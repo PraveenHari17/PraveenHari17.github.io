@@ -1251,7 +1251,7 @@ footer{
       <li><a href="#skills"><span class="num">04</span>Skills</a></li>
       <li><a href="#education"><span class="num">05</span>Education</a></li>
       <li><a href="#contact"><span class="num">06</span>Contact</a></li>
-      <li><a href="assets/Praveen_Hari_Resume.pdf" class="resume-btn" id="resumeBtn" download="Praveen_Hari_Resume.pdf">Download résumé</a></li>
+      <li><a href="assets/Praveen_Hari_Resume.pdf?v=202611" class="resume-btn" id="resumeBtn" download="Praveen_Hari_Resume.pdf">Download résumé</a></li>
     </ul>
     <button class="menu-toggle" id="menuToggle" aria-label="Menu">
       <span></span><span></span>
@@ -2696,10 +2696,7 @@ animSpot();
 /* =========================================================
    RESUME — the navigation link downloads the current PDF directly
    ========================================================= */
-document.getElementById('resumeBtn').addEventListener('click', (e) => {
-  e.preventDefault();
-  window.scrollTo({top: document.getElementById('contact').offsetTop - 80, behavior:'smooth'});
-});
+// The native download link opens the current resume without a JavaScript redirect.
 
 /* =========================================================
    INITIAL RENDER
